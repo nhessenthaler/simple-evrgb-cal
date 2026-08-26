@@ -5,7 +5,7 @@
 
 **Nico Hessenthaler**, **Adam T. Müller**, and **Nicolaj C. Stache**
 
-_Published at [BMVC 2026]_
+_Accepted at the 37th British Machine Vision Conference (BMVC) 2026_
 
 [![Paper]()](Link_to_Paper)
 
