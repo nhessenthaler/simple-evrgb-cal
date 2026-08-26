@@ -401,11 +401,14 @@ simple-evrgb-cal/
 If you use this work in a research paper, please cite our publication:
 
 ```bibtex
-@inproceedings{hessenthaler2026simplified,
-  title={Simplified Cross-Modal Calibration for Heterogeneous Event-RGB Stereo Systems},
-  author={Hessenthaler, Nico and M{\"u}ller, Adam T. and Stache, Nicolaj C.},
-  booktitle={British Machine Vision Conference (BMVC)},
-  year={2026}
+@misc{hessenthaler_2026_simplified,
+      title={Simplified Cross-Modal Calibration for Heterogeneous Event-RGB Stereo Systems}, 
+      author={Nico Hessenthaler and Adam T. Müller and Nicolaj C. Stache},
+      year={2026},
+      eprint={2608.22965},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.22965}, 
 }
 ```
 
